@@ -4,7 +4,7 @@
   "description": "من فكرة بالعربي لبرومبت إعلان سينمائي جاهز لموديل Wan 2.2، مع إعدادات التوليد المجاني على Colab.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./1-index.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
